@@ -1,33 +1,34 @@
 :root {
-  --bg: #fdf3e7;
-  --field: #fffaf4;
-  --card: #ffffff;
-  --text: #2b2320;
-  --muted: #7a6a62;
-  --line: #f0dfcf;
-  --accent: #c9553a;
+  /* Paper & blue: the paper tones and muted blue of amalmehta.com, terracotta on the airmail edge */
+  --bg: #f8f3ea;
+  --field: #fbf7f0;
+  --card: #fffdf9;
+  --text: #29241f;
+  --muted: #6b6158;
+  --line: #ebe2d3;
+  --accent: #2f5d8a;
   --accent-text: #ffffff;
   --ok: #2f7a4a;
   --error: #b3261e;
-  --airmail: #3d6fb4;
-  --line-strong: #e6cdb6;
-  --chip-on: #fbe6dc;
+  --airmail: #c97a55;
+  --line-strong: #dccfbb;
+  --chip-on: #e5edf5;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1c1715;
-    --field: #1c1715;
-    --card: #26201d;
-    --text: #f5ece6;
-    --muted: #b3a39a;
-    --line: #3d332e;
-    --accent: #f08a6c;
-    --accent-text: #2a120b;
+    --bg: #161412;
+    --field: #1a1816;
+    --card: #201d1a;
+    --text: #ece6dc;
+    --muted: #a69d91;
+    --line: #34302b;
+    --accent: #8db6dd;
+    --accent-text: #10202f;
     --ok: #79c795;
     --error: #ff8a80;
-    --airmail: #7fa6e3;
-    --line-strong: #4a3e38;
-    --chip-on: #3a2a24;
+    --airmail: #d48d6c;
+    --line-strong: #46403a;
+    --chip-on: #22303d;
   }
 }
 
@@ -51,7 +52,7 @@ body {
   border: 1px solid var(--line);
   border-radius: 24px;
   padding: 36px;
-  box-shadow: 0 12px 40px rgba(120, 70, 40, 0.08);
+  box-shadow: 0 12px 40px rgba(80, 60, 40, 0.08);
 }
 
 h1 { margin: 0 0 10px; font-size: 30px; }
