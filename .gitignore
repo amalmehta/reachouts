@@ -1,2 +1,8 @@
 .DS_Store
 .claude/
+
+# Build notes, kept local
+/CLAUDE.md
+/Guides.md
+/Shortcuts.md
+/advice tab.md
